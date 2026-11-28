@@ -114,7 +114,7 @@ function EventCard({ event }: { event: Event }) {
           <button
             onClick={() => {
               // Open contact email
-              window.location.href = 'mailto:contact@penamadridista.ca?subject=Event%20Inquiry'
+              window.location.href = 'mailto:joseluis@halamadrid.ca?subject=Event%20Inquiry'
             }}
             className="btn-secondary block text-center w-full"
           >
